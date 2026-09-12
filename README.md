@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Christelle Janine Lureñana
 
 **Security Detection · Network Engineering · Automation**  
-Polytechnic University of the Philippines · GPA: 1.23 / 1.00
+Polytechnic University of the Philippines
 
 ---
 
